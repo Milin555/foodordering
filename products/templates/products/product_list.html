@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product List</title>
+</head>
+<body>
+    <h1>Food Products</h1>
+    <ul>
+        {% for product in products %}
+        <li>
+            <h2>{{ product.product_name }}</h2>
+            <p>{{ product.product_description }}</p>
+            <p>Price: ${{ product.product_price }}</p>
+            <p>Demo Price: ${{ product.product_demo_price }}</p>
+            <p>Quantity: {{ product.quantity }}</p>
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
